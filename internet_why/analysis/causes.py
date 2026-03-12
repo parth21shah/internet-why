@@ -1,0 +1,5 @@
+CAUSE_ISP_CONGESTION = "Regional ISP congestion"
+CAUSE_DNS_DELAY = "DNS resolver delay"
+CAUSE_ROUTING = "Upstream routing issue"
+CAUSE_LOCAL_ISSUE = "Local network instability"
+CAUSE_INCONCLUSIVE = "Inconclusive"

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "internet-why"
+version = "0.1.0"
+description = "CLI diagnostics to explain likely causes of slow internet"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "internet-why contributors" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+  "Topic :: System :: Networking",
+]
+dependencies = [
+  "platformdirs>=4.2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/example/internet-why"
+Repository = "https://github.com/example/internet-why"
+Issues = "https://github.com/example/internet-why/issues"
+
+[project.scripts]
+internet-why = "internet_why.cli:main"
+iwhy = "internet_why.cli:main"
+
+[tool.setuptools]
+packages = ["internet_why", "internet_why.collectors", "internet_why.analysis", "internet_why.report", "internet_why.history"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
