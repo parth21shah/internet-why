@@ -4,6 +4,8 @@ A CLI that explains why your internet is slow.
 
 `internet-why` runs practical network diagnostics and translates raw signals into ranked likely causes with confidence and next steps.
 
+![internet-why demo](https://github.com/parth21shah/internet-why/releases/download/v0.1.0/demo.gif)
+
 ## Why this exists
 
 Most network tools show metrics. This tool answers the question users actually have:
