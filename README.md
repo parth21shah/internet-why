@@ -19,7 +19,7 @@ internet-why --json
 iwhy --compare-last
 ```
 
-## Goals for v1
+## Goals
 
 - Cross-platform diagnostics (Linux/macOS/Windows)
 - Plain-language cause analysis with confidence percentage
@@ -27,4 +27,3 @@ iwhy --compare-last
 - Local history (7-day retention), opt-out per run
 - No telemetry
 
-See [SPEC.md](SPEC.md) for the complete product specification.
