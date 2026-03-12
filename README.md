@@ -62,6 +62,34 @@ internet-why --redact
 iwhy --compare-last
 ```
 
+## Demo (asciinema/GIF)
+
+Quick local demo script:
+
+```bash
+bash scripts/demo.sh
+```
+
+Record terminal demo with asciinema:
+
+```bash
+# install once (example)
+pipx install asciinema
+
+# record
+asciinema rec demo.cast -c "bash scripts/demo.sh"
+```
+
+Convert to GIF (optional, using agg):
+
+```bash
+# install once
+cargo install --git https://github.com/asciinema/agg
+
+# render
+agg demo.cast demo.gif
+```
+
 ## Supported checks
 
 - Latency and packet loss probes (IPv4 + IPv6 when available)
