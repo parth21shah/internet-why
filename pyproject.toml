@@ -25,9 +25,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/example/internet-why"
-Repository = "https://github.com/example/internet-why"
-Issues = "https://github.com/example/internet-why/issues"
+Homepage = "https://github.com/parth21shah/internet-why"
+Repository = "https://github.com/parth21shah/internet-why"
+Issues = "https://github.com/parth21shah/internet-why/issues"
 
 [project.scripts]
 internet-why = "internet_why.cli:main"
